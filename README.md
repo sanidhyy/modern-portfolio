@@ -110,7 +110,7 @@ NEXT_TELEMETRY_DISABLED="1"
 RESEND_API_KEY="re_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 RESEND_FROM_EMAIL="Your Name <me@example.com>"
 CONTACT_TO_EMAIL="contact@example.com"
-CONTACT_SITE_URL="https://awersome-portfolio.netlify.app"
+CONTACT_SITE_URL="http://localhost:3000"
 RESEND_TEMPLATE_CONTACT_USER="contact-thank-you"
 RESEND_TEMPLATE_CONTACT_ADMIN="contact-admin"
 
