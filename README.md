@@ -190,7 +190,7 @@ Useful resources and dependencies that are used in Modern Portfolio.
 - [eslint](https://www.npmjs.com/package/eslint): ^9.39.5
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.4.6
 - [framer-motion](https://www.npmjs.com/package/framer-motion): ^15.0.3
-- [next](https://www.npmjs.com/package/next): 16.4.6
+- [next](https://www.npmjs.com/package/next): 16.5.3
 - [postcss](https://www.npmjs.com/package/postcss): ^8.5.35
 - [react](https://www.npmjs.com/package/react): 19.3.1
 - [react-countup](https://www.npmjs.com/package/react-countup): ^6.4.2
